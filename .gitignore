@@ -27,6 +27,12 @@ go.work.sum
 # env file
 .env
 
+# Local integration scaffolding (fake gh shim, fake backend) — not for commit
+/fake/
+/bin/
+/codespacedf
+/codespacedf-config.json
+
 # Editor/IDE
 # .idea/
 # .vscode/
